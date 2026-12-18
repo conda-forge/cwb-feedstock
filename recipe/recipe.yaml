@@ -18,7 +18,7 @@ source:
     - patches/0001-Install-the-wavescan-dictionary-pcm-under-either-ROO.patch
 
 build:
-  number: 0
+  number: 1
   skip:
     - not linux
 
