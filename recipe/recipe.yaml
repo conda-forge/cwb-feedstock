@@ -16,9 +16,13 @@ source:
     # rule that ROOT 6.40 broke; the other eight were fixed upstream. Not yet
     # sent upstream.
     - patches/0001-Install-the-wavescan-dictionary-pcm-under-either-ROO.patch
+    # The LAL >= 7.3 guards in tools/cwb/mdc.{hh,cc} are false for LAL 8, which
+    # selects the removed lal/LIGOLwXMLInspiralRead.h. Upstream 26bfd3fc
+    # (MR !28), merged after 6.4.8.0; drop when the next release is packaged.
+    - patches/0002-fix-mdc-build-against-LAL-8-by-dropping-the-LAL-vers.patch
 
 build:
-  number: 0
+  number: 1
   skip:
     - not linux
 

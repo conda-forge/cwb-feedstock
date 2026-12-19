@@ -5,7 +5,7 @@
 
 [workspace]
 name = "cwb-feedstock"
-version = "2026.9.19"  # conda-smithy version used to generate this file
+version = "2026.12.2"  # conda-smithy version used to generate this file
 description = "Pixi configuration for conda-forge/cwb-feedstock"
 authors = ["@conda-forge/cwb"]
 channels = ["conda-forge"]
@@ -29,6 +29,7 @@ description = "Lint the feedstock recipe"
 [feature.build.dependencies]
 conda-build = ">=26.3"
 conda-forge-ci-setup = "4.*"
+python = "3.14.*"
 rattler-build = "*"
 
 [feature.build.tasks.inspect-all]
@@ -37,15 +38,6 @@ description = "List contents of all packages found in rattler-build build direct
 [feature.build.tasks.build]
 cmd = "rattler-build build --recipe recipe"
 description = "Build cwb-feedstock directly (without setup scripts), no particular variant specified"
-[feature.build.tasks."build-linux_64_root_base6.36.14root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_root_base6.36.14root_cxx_standard20.yaml --target-platform linux-64"
-description = "Build cwb-feedstock with variant linux_64_root_base6.36.14root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_root_base6.36.14root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_root_base6.36.14root_cxx_standard20.yaml --target-platform linux-64"
-description = "Debug cwb-feedstock with variant linux_64_root_base6.36.14root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_root_base6.36.14root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_root_base6.36.14root_cxx_standard20.yaml"
-description = "List contents of cwb-feedstock packages built for variant linux_64_root_base6.36.14root_cxx_standard20"
 [feature.build.tasks."build-linux_64_root_base6.38.6root_cxx_standard20"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_root_base6.38.6root_cxx_standard20.yaml --target-platform linux-64"
 description = "Build cwb-feedstock with variant linux_64_root_base6.38.6root_cxx_standard20 directly (without setup scripts)"
@@ -64,24 +56,24 @@ description = "Debug cwb-feedstock with variant linux_64_root_base6.38.6root_cxx
 [feature.build.tasks."inspect-linux_64_root_base6.38.6root_cxx_standard23"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_root_base6.38.6root_cxx_standard23.yaml"
 description = "List contents of cwb-feedstock packages built for variant linux_64_root_base6.38.6root_cxx_standard23"
-[feature.build.tasks."build-linux_64_root_base6.40.4root_cxx_standard20"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_root_base6.40.4root_cxx_standard20.yaml --target-platform linux-64"
-description = "Build cwb-feedstock with variant linux_64_root_base6.40.4root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_root_base6.40.4root_cxx_standard20"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_root_base6.40.4root_cxx_standard20.yaml --target-platform linux-64"
-description = "Debug cwb-feedstock with variant linux_64_root_base6.40.4root_cxx_standard20 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_root_base6.40.4root_cxx_standard20"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_root_base6.40.4root_cxx_standard20.yaml"
-description = "List contents of cwb-feedstock packages built for variant linux_64_root_base6.40.4root_cxx_standard20"
-[feature.build.tasks."build-linux_64_root_base6.40.4root_cxx_standard23"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_root_base6.40.4root_cxx_standard23.yaml --target-platform linux-64"
-description = "Build cwb-feedstock with variant linux_64_root_base6.40.4root_cxx_standard23 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_root_base6.40.4root_cxx_standard23"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_root_base6.40.4root_cxx_standard23.yaml --target-platform linux-64"
-description = "Debug cwb-feedstock with variant linux_64_root_base6.40.4root_cxx_standard23 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_root_base6.40.4root_cxx_standard23"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_root_base6.40.4root_cxx_standard23.yaml"
-description = "List contents of cwb-feedstock packages built for variant linux_64_root_base6.40.4root_cxx_standard23"
+[feature.build.tasks."build-linux_64_root_base6.40.6root_cxx_standard23"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_root_base6.40.6root_cxx_standard23.yaml --target-platform linux-64"
+description = "Build cwb-feedstock with variant linux_64_root_base6.40.6root_cxx_standard23 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_root_base6.40.6root_cxx_standard23"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_root_base6.40.6root_cxx_standard23.yaml --target-platform linux-64"
+description = "Debug cwb-feedstock with variant linux_64_root_base6.40.6root_cxx_standard23 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_root_base6.40.6root_cxx_standard23"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_root_base6.40.6root_cxx_standard23.yaml"
+description = "List contents of cwb-feedstock packages built for variant linux_64_root_base6.40.6root_cxx_standard23"
+[feature.build.tasks."build-linux_64_root_base6.42.2root_cxx_standard23"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_root_base6.42.2root_cxx_standard23.yaml --target-platform linux-64"
+description = "Build cwb-feedstock with variant linux_64_root_base6.42.2root_cxx_standard23 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_root_base6.42.2root_cxx_standard23"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_root_base6.42.2root_cxx_standard23.yaml --target-platform linux-64"
+description = "Debug cwb-feedstock with variant linux_64_root_base6.42.2root_cxx_standard23 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_root_base6.42.2root_cxx_standard23"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_root_base6.42.2root_cxx_standard23.yaml"
+description = "List contents of cwb-feedstock packages built for variant linux_64_root_base6.42.2root_cxx_standard23"
 
 [environments]
 build = ["build"]
