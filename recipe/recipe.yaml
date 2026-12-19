@@ -39,9 +39,9 @@ requirements:
   host:
     - healpix_cxx >=3.80
     - libframel
-    - liblal
-    - liblalburst
-    - liblalmetaio
+    - liblal >=7.3
+    - liblalburst >=2.0
+    - liblalmetaio >=4.0
     - liblalsimulation
     - root_base
     - root_cxx_standard
